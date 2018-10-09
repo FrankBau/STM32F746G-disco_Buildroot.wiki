@@ -17,6 +17,11 @@ git fetch http://openocd.zylin.com/openocd refs/changes/18/3918/16 && git checko
 ./configure --enable-stlink
 make
 sudo make install
+```
+
+testing
+
+```
 sudo openocd -f board/stm32f746g-disco.cfg  -c "program /home/embedded/Desktop/STM32746G-DISCO_Demo_V1.4.0.hex reset exit"
 Open On-Chip Debugger 0.10.0+dev-00208-gc892814f (2018-10-09-21:15)
 Licensed under GNU GPL v2
